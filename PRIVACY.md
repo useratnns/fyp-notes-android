@@ -16,7 +16,7 @@ This is a list of permissions required and asked by the App in order to properly
 
 - `android.permission.INTERNET`
 
-  Used by [Nextcloud Single Sign On library](https://github.com/nextcloud/Android-SingleSignOn/) to communicate with your Nextcloud instance and synchronize contents.
+  Used by [Nextcloud Single Sign On library](https://github.com/useratnns/Android-SingleSignOn/) to communicate with your Nextcloud instance and synchronize contents.
 
 - `android.permission.ACCESS_NETWORK_STATE`
 
@@ -24,7 +24,7 @@ This is a list of permissions required and asked by the App in order to properly
 
 - `android.permission.GET_ACCOUNTS`
 
-  Used by [Nextcloud Single Sign On library](https://github.com/nextcloud/Android-SingleSignOn/) to read available accounts to import.
+  Used by [Nextcloud Single Sign On library](https://github.com/useratnns/Android-SingleSignOn/) to read available accounts to import.
 
 - `android.permission.WAKE_LOCK`
 
